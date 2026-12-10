@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{C as t,Z as n,ut as r,yt as i}from"./useTimeout-BKZKd06U.js";var a;function o(){return(o=e((()=>{i(),a={light:r,dark:n,system:t}})))()}var s;function c(){return(c=e((()=>{s=[{value:`light`,label:`Light`},{value:`dark`,label:`Dark`},{value:`system`,label:`System`}]})))()}export{o as i,c as n,a as r,s as t};

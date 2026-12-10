@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{en as t,tn as n}from"./useTimeout-BKZKd06U.js";function r(e){return n(e,`base-ui`)}function i(){return(i=e((()=>{t()})))()}export{r as n,i as t};

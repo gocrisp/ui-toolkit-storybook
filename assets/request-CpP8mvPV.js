@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";var t;function n(){return(n=e((()=>{t=class extends Error{status;body;constructor(e,t,n){super(n),this.name=`HttpError`,this.status=e,this.body=t}}})))()}export{n,t};
