@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{Bt as t,Gt as n,Pt as r,Ut as i}from"./useTimeout-BKZKd06U.js";function a(e){return e==null?i:e.type.startsWith(`key`)?t:e.type.startsWith(`mouse`)||e.type.startsWith(`pointer`)?n:i}function o(){return(o=e((()=>{r()})))()}export{o as n,a as t};
